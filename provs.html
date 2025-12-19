@@ -1,0 +1,241 @@
+ <!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Essential Stationery</title>
+<style>
+    .header{
+        padding:14px 16px;
+        font-size: 30px;
+        background-color: #3aa2a0;
+    }
+        *{box-sizing:border-box}
+     body
+     {
+      background-image: url(https://inkarto.com/cdn/shop/collections/shutterstock_264955139_15a8bf8e-ed4f-4afc-9730-96f3e51c8a6e.jpg?v=1760255293);
+
+    background-repeat: none;
+    background-size: 50% 100%;
+    background-position: center;
+     }
+  .nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+  }
+  .brand{font-weight:700; font-size: 1.25rem; letter-spacing:0.5px; background-color:chocolate; color:black }
+  .menu{display:flex; gap:18px; align-items:center;
+  }
+  .menu a{ color:rgba(4, 1, 12, 0.95); text-decoration:none; font-weight:600}
+  .search{display:flex; gap:8px;}
+  .search input{
+    padding:8px 10px; border-radius:999px; border:2 px solid black; width:180px;  height: 40px;
+  }
+  .cta{
+    background:#ffd166; color:#2b2b2b; padding:8px 12px; border-radius:8px; text-decoration:none; font-weight:700
+  }
+  .hero{
+    max-width:1100px;
+    background-color: rgb(243, 170, 75);
+    margin:22px auto;
+    display:flex;
+    gap:20px;
+    align-items:center;
+    padding:18px;
+  }
+  .hero-card{
+    background:linear-gradient(180deg,white, #fafafa);
+    padding:24px;
+    flex:1;
+    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    height:300px;
+  }
+  #products
+  {
+    padding:15px;
+    background-color: brown;
+  }
+  .hero-card h1{margin:0 0 8px; font-size:2rem;}
+  .hero-card p{margin:0 0 14px; color:#555}
+  .hero-actions{display:flex; gap:12px}
+  .btn{ color:#2b2b2b; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:700; background-color: #3aa2a0;}
+  .grid{
+    max-width:1100px;
+    margin:12px auto 40px;
+    display:grid;
+    gap:18px;
+    grid-template-columns:repeat(1,1fr);
+    padding:0 18px;
+  }
+  .card{
+     background-color:rgb(243,170,75); 
+    border:  2px solid brown;
+    padding:20px;
+    box-shadow:0 6px 14px rgba(12,12,12,0.06);
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+  .card img{width:96px; height:96px; object-fit:cover; border-radius:8px}
+  .card .meta{flex:1}
+  .card h3{margin:0 0 6px; font-size:1.05rem}
+  .price{font-weight:700;}
+  .add{background:#efefef; border:none; padding:8px 10px; border-radius:8px; cursor:pointer}
+  footer{max-width:1100px;margin:0 auto 30px;padding:18px;color:#444;font-size:0.95rem}
+  @media(min-width:700px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .hero{padding:30px}
+  }
+  @media(min-width:1000px){
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .hero{gap:30px}
+    .hero-card{flex:0 0 60%}
+  }
+  .right{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.sidebar
+    {
+        display:flex;
+        flex-direction:column;
+        gap:20px;
+        background-color:rgb(99, 70, 245);
+        color: rgb(242, 254, 107);
+    }
+    .layout
+    {
+        display:flex;
+        flex-direction:row;
+        gap:20px;
+        align-items:flex-start;
+        margin: 0 auto;
+    }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav">
+  <div class="brand"><h2><i>EssentialZ</i><h2></div>
+
+  <div class="menu">
+    <a href="#"><u>Home</u></a>
+    <a href="https://scooboo.in/collections/gel-pens"><u>Products</u></a>
+    <a href="about.html"><u>About</u></a>
+    <a href="#contact"><u>Contact</u></a>
+    
+        <a href="proform.html"><u>Sign in</u></a>
+            <a href="proform.html"><u>Sign Up</u></a>
+  </div>
+
+  <div class="right">
+    <div class="search">
+      <input type="search" placeholder="Search pens, books..." />
+    </div>
+    <a class="cta" href="#">Cart (0)</a>
+  </div>
+</nav>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-card">
+    <h1 id="hero-title">Quality stationery for school, office & art</h1>
+    <p>Notebooks, pens, markers, organizers and more — curated for daily use and creativity. We have:</p>
+    <ul type="disc">
+      <li>Pens and Pencils</li>
+      <li>Sketches and Markers</li>
+      <li>College needs</li>
+      <li>Geometry Needs</li>
+      <li>Notebboks and Registers</li>
+      <li>Files and Folders</li>
+    </ul>
+    <div class="hero-actions">
+      <a class="btn" href="#products">Shop Now</a>
+      <a class="btn" style="background:#ffd166;color:#2b2b2b" href="#deals">Today's Deals</a>
+    </div>
+  </div> 
+  <div style="flex:0 0 320px;">
+    <img src="https://www.jeunepremier.com/cdn/shop/files/PencilBoxFilledMappedboys_open1_d09a35bd-c953-4593-a4a0-e954a731aa33.jpg?v=1745913646&width=1445" alt="stationery set" style="width:100%;border-radius:10px;display:block;box-shadow:0 8px 20px rgba(0,0,0,0.08)">
+  </div>
+</section>
+<section id="products" class="grid" aria-label="Products">
+  <article class="card">
+    <img src="https://m.media-amazon.com/images/I/71u5-wVIYuL.jpg" alt="Notebook">
+    <div class="meta">
+      <h3>Hardcover Notebook — A5</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div><span class="price">₹199</span><div style="color:#666;font-size:0.9rem">80 pages, Ruled</div></div>
+        <button style="background-color:  rgb(245, 141, 141);"class="add">Add</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://www.antmascot.com/_next/image?url=https%3A%2F%2Fd3olmw93qe7qxx.cloudfront.net%2Fimages%2Fproducts%2FFinegrip.jpg&w=3840&q=85" alt="Ball pen">
+    <div class="meta">
+      <h3>Comfort Ball Pen (Pack of 5)</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div><span class="price">₹149</span><div style="color:#666;font-size:0.9rem">Smooth writing</div></div>
+        <button style="background-color:  rgb(245, 141, 141);" class="add">Add</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://djl2kq23xfhqi.cloudfront.net/productimages/WebP/TD7899-48.webp" alt="Markers">
+    <div class="meta">
+      <h3>Artist Markers — 12 colors</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div><span class="price">₹399</span><div style="color:#666;font-size:0.9rem">Blendable tips</div></div>
+        <button style="background-color:  rgb(245, 141, 141);" class="add">Add</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTB06WXNjybyL1dAx_TWE-Q0ZfpP9A_s86Ip7dDyaVQbwJJ-CCi7XWorL9V94b5rihY_5EqA153_Y97lLMXV8PeYzKWvbjfn2wYGIfGUkzj4Y9JUu_6ZP-A8g" alt="Stapler">
+    <div class="meta">
+      <h3>Mini Stapler</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div><span class="price">₹129</span><div style="color:#666;font-size:0.9rem">Compact & durable</div></div>
+        <button style="background-color:  rgb(245, 141, 141);" class="add">Add</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://m.media-amazon.com/images/I/31JmR7MCE6L._AC_UF1000,1000_QL80_.jpg" alt="Ruler">
+    <div class="meta">
+      <h3>Stainless Steel Ruler — 30cm</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div><span class="price">₹79</span><div style="color:#666;font-size:0.9rem">Clear markings</div></div>
+        <button style="background-color:  rgb(245, 141, 141);" class="add">Add</button>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="https://m.media-amazon.com/images/I/51vd4Dmc17L.jpg" alt="Eraser">
+    <div class="meta">
+      <h3>Precision Eraser</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div><span class="price">₹49</span><div style="color:#666;font-size:0.9rem">No smudges</div></div>
+        <button style="background-color: rgb(245, 141, 141);" class="add">Add</button>
+      </div>
+    </div>
+  </article>
+</section>
+<br>
+<footer>
+  <div id="contact"style="max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;gap:12px;align-items:center;color: white;">
+    <div>© 2025 Essentialz Stationery</div>
+    <div>Support: help@example.com</div>
+    <div> Contact us at:<br>E-mail:EssentialZ@gmail.com<br>Contact: +91 9898985555</div>
+  </div>
+</footer>
+</body>
+</html>
